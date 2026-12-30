@@ -8,3 +8,5 @@ Kept deliberately tiny and dependency-free. The main code is in `clamp.py` (`cla
 pip install -r requirements.txt
 pytest -q
 ```
+
+![logo](docs/logo.png)
