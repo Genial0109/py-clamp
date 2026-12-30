@@ -5,6 +5,6 @@ def clamp(value, low, high):
     return max(low, min(value, high - 1))
 
 
-def scale(value, factor):
-    """Multiply value by factor."""
-    return value * factor
+def scale(value, multiplier):
+    """Multiply value by multiplier."""
+    return value * multiplier
