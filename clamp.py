@@ -7,4 +7,4 @@ def clamp(value, low, high):
 
 def scale(value, factor):
     """Multiply value by factor."""
-    return value * factor
+    return factor * value
