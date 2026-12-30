@@ -15,3 +15,7 @@ def test_scale():
 def test_bad_range():
     with pytest.raises(ValueError):
         clamp(1, 5, 0)
+
+
+def test_clamp_above():
+    assert clamp(15, 0, 10) == 10
