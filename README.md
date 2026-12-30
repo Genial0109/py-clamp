@@ -8,3 +8,7 @@ Kept deliberately tiny and dependency-free. The main code is in `clamp.py` (`cla
 pip install -r requirements.txt
 pytest -q
 ```
+
+## Example
+
+See the tests for small examples of every function.
